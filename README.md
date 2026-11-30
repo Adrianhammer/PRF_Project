@@ -2,8 +2,6 @@
 
 Group 05 · Programming Foundations (PRF) · ISEG – Lisbon School of Economics and Management, 2026/27
 
-Guilherme Miranda · Adrian Hammer · Federico Cessari · Quirin Spirkl · Aylin Akpinar
-
 **Live app:** https://adrianhammer.pythonanywhere.com/
 
 ## Research questions
